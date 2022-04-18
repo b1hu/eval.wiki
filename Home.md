@@ -12,9 +12,10 @@ This project is for people to better use The Pomodoro Technique.
 ## Functionality - 35%
 > Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
 
-The website load successfully and all functions works well. (Function: setting button, change work and break time, change display mode, change audio setting, turn on/off keyboard shortcuts.)
-The website and its associated features are very much in line with the Tomato Work Method. It works fine on mobile and PC, and both on chrome, IE and Firefox. 
-The entire project is currently very complete with all the features.
+* The website load successfully and all functions works well. (Function: setting button, change work and break time, change display mode, change audio setting, turn on/off keyboard shortcuts.)
+* The website and its associated features are very much in line with the Tomato Work Method. 
+* It works fine on mobile and PC, and both on chrome, IE and Firefox. 
+* The entire project is currently very complete with all the features.
 
 #### Score: 10/10
 
