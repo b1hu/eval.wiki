@@ -1,9 +1,9 @@
 #### Team: Brute Force II | Group 2
 
 # Overview
-| Date       | Evaluator   | Github Project Link      |  Final Score | 
-| ---------- | ----------- | ------------------------ | ------------ | 
-| `mm-dd-yy` | `your name` | `https://github.com/...` | `/10`       |
+| Date       | Evaluator   | Github Project Link                             |  Final Score | 
+| ---------- | ----------- | ------------------------                        | ------------ | 
+| `04-17-22` | `Baitong Hu`| `https://github.com/ntrappe/cse110-w21-group33` | `/10`        |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
